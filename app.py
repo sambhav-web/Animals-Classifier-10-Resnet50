@@ -5,7 +5,7 @@ from tensorflow.keras.applications import resnet
 import numpy as np
 model=load_model('model.keras')
 st.title("Animal Classifier")
-st.info("This model is built using resnet as pretrained model and transfer learning with accuracy around 97%")
+st.info("**Note:** This model is built using resnet as pretrained model and transfer learning with accuracy around 97%")
 file=st.file_uploader("Upload Image",type=['jpg','jpeg','png'])
 def classify(image):
   animals={
