@@ -9,17 +9,17 @@ st.info("**Note:** This model is built using resnet as pretrained model and tran
 file=st.file_uploader("Upload Image",type=['jpg','jpeg','png'])
 def classify(image):
   animals={
-      0:'cavallo',
-      1:'pecora',
-      2:'elefante',
-      3:'gatto',
-      4:'scoiattolo',
-      5:'gallina',
-      6:'ragno',
-      7:'mucca',
-      8:'cane',
-      9:'farfalla'
-    }
+    0 : 'cane',
+    1 : 'cavallo',
+    2 : 'elefante',
+    3 : 'farfalla',
+    4 : 'gallina',
+    5 : 'gatto',
+    6 : 'mucca',
+    7 : 'pecora',
+    8 : 'ragno',
+    9 : 'scoiattolo'
+  }
   img=Image.open(image).resize((224,224))
   img=np.array(img)
   img=resnet.preprocess_input(img)
