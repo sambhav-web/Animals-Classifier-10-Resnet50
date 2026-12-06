@@ -28,7 +28,7 @@ def classify(image):
   pred=np.argmax(pred,axis=1)[0]
   return animals[pred]
 if file:
-  st.image(file,caption="Uploaded Image",use_column_width=True)
+  st.image(file,caption="Uploaded Image",width='content')
   prediction=classify(file)
-  column=st.columns(border=True)
-  column.success(f"Prediction : {prediction}")
+  container=st.container(border=True)
+  container.success(f"Prediction : {prediction}")
